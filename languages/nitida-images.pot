@@ -1,0 +1,1247 @@
+# Copyright (C) 2026 Nitida
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Nitida Images 0.1.2\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/nitida-images\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-30T06:13:52+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: potool.py\n"
+"X-Domain: nitida-images\n"
+
+#. Plugin Name of the plugin
+#: nitida-images.php
+#: includes/class-admin.php:184
+#: includes/class-admin.php:185
+#: includes/class-admin.php:582
+msgid "Nitida Images"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: nitida-images.php
+msgid "https://getnitida.com/images/"
+msgstr ""
+
+#. Description of the plugin
+#: nitida-images.php
+msgid "Converts your JPEG and PNG images to WebP and AVIF, in your browser or on your server. No cloud, no credits, originals are never touched."
+msgstr ""
+
+#. Author of the plugin
+#: nitida-images.php
+#: includes/class-admin.php:485
+msgid "Nitida"
+msgstr ""
+
+#. Author URI of the plugin
+#: nitida-images.php
+msgid "https://getnitida.com/"
+msgstr ""
+
+#: includes/class-admin.php:105
+msgid "You are not allowed to change these settings."
+msgstr ""
+
+#: includes/class-admin.php:109
+msgid "The link you followed has expired. Go back and try again."
+msgstr ""
+
+#: includes/class-admin.php:289
+msgid "The engine setting is \"Server\"."
+msgstr ""
+
+#: includes/class-admin.php:292
+msgid "The browser engine needs WordPress 7.1 or later."
+msgstr ""
+
+#: includes/class-admin.php:295
+msgid "The browser engine needs HTTPS."
+msgstr ""
+
+#: includes/class-admin.php:297
+msgid "The browser engine is switched off on this site."
+msgstr ""
+
+#: includes/class-admin.php:343
+msgid "Working..."
+msgstr ""
+
+#: includes/class-admin.php:344
+msgid "Conversion finished."
+msgstr ""
+
+#: includes/class-admin.php:345
+msgid "Queued: the background run converts it shortly."
+msgstr ""
+
+#: includes/class-admin.php:346
+msgid "Copies removed."
+msgstr ""
+
+#. translators: %s: error message
+#: includes/class-admin.php:348
+msgid "Failed: %s"
+msgstr ""
+
+#. translators: %s: error message
+#. translators: %s: percent saved
+#: includes/class-admin.php:350
+#: includes/class-admin.php:511
+msgid "-%s%%"
+msgstr ""
+
+#: includes/class-admin.php:359
+msgid "Not converted"
+msgstr ""
+
+#: includes/class-admin.php:360
+msgid "Optimized"
+msgstr ""
+
+#: includes/class-admin.php:361
+msgid "Partly done"
+msgstr ""
+
+#: includes/class-admin.php:362
+msgid "Error"
+msgstr ""
+
+#: includes/class-admin.php:363
+#: includes/class-admin.php:687
+#: includes/class-migrate.php:633
+msgid "Skipped"
+msgstr ""
+
+#: includes/class-admin.php:375
+#: includes/class-admin.php:677
+msgid "Start"
+msgstr ""
+
+#. translators: %d: number of files that cannot be used
+#: includes/class-admin.php:376
+#: includes/class-migrate.php:620
+msgid "Run again"
+msgstr ""
+
+#: includes/class-admin.php:377
+#: includes/class-admin.php:678
+msgid "Pause"
+msgstr ""
+
+#: includes/class-admin.php:378
+msgid "Pausing after the current images..."
+msgstr ""
+
+#: includes/class-admin.php:379
+#: includes/class-admin.php:679
+msgid "Resume"
+msgstr ""
+
+#: includes/class-admin.php:380
+#: includes/class-migrate.php:621
+msgid "Continue"
+msgstr ""
+
+#: includes/class-admin.php:381
+msgid "Ready."
+msgstr ""
+
+#: includes/class-admin.php:382
+msgid "Paused. Press Resume to continue."
+msgstr ""
+
+#: includes/class-admin.php:383
+msgid "Finished."
+msgstr ""
+
+#: includes/class-admin.php:384
+msgid "Continue in this browser (faster)"
+msgstr ""
+
+#: includes/class-admin.php:385
+msgid "Converting in the background on your server. You can close this tab."
+msgstr ""
+
+#: includes/class-admin.php:386
+msgid "A conversion is marked as running, but nothing on this screen is driving it (the tab was closed or reloaded). Press Continue to carry on."
+msgstr ""
+
+#: includes/class-admin.php:387
+msgid "Loading the browser engine. The first run downloads about 3.7 MB, later runs use your browser cache."
+msgstr ""
+
+#. translators: %d: number of parallel workers
+#: includes/class-admin.php:389
+msgid "Converting in your browser with %d parallel workers."
+msgstr ""
+
+#. translators: %d: number of parallel workers
+#: includes/class-admin.php:390
+msgid "Converting on your server."
+msgstr ""
+
+#. translators: %d: percent, a multiple of 10
+#: includes/class-admin.php:392
+msgid "Progress: %d percent."
+msgstr ""
+
+#. translators: %d: percent, a multiple of 10
+#: includes/class-admin.php:394
+msgid "The browser engine could not run (%s). Switched to the server engine. Keep this tab open."
+msgstr ""
+
+#. translators: %s: reason
+#: includes/class-admin.php:396
+msgid "The browser engine is not available (%s). Using the server engine."
+msgstr ""
+
+#. translators: %s: reason
+#: includes/class-admin.php:397
+#: includes/class-migrate.php:628
+msgid "The connection to the site was lost. Press Continue to try again."
+msgstr ""
+
+#. translators: %d: number of workers
+#: includes/class-admin.php:399
+msgid "Browser engine: converts in this browser with up to %d parallel workers. Your images do not leave your site."
+msgstr ""
+
+#. translators: %s: reason the browser engine is off
+#: includes/class-admin.php:401
+msgid "Server engine: converts on your server while this screen stays open. (%s)"
+msgstr ""
+
+#. translators: %s: reason the browser engine is off
+#: includes/class-admin.php:402
+msgid "Server engine: the browser engine failed on this screen, so the server is used until you reload."
+msgstr ""
+
+#. translators: %d: number of workers
+#: includes/class-admin.php:404
+msgid "Ready, up to %d parallel workers"
+msgstr ""
+
+#. translators: %d: number of workers
+#: includes/class-admin.php:405
+msgid "The browser engine is not available on this site."
+msgstr ""
+
+#: includes/class-admin.php:406
+msgid "This page is not cross-origin isolated, so the browser cannot share memory with the converter. A security plugin or your host may remove the needed headers."
+msgstr ""
+
+#: includes/class-admin.php:407
+msgid "This browser cannot run web workers."
+msgstr ""
+
+#: includes/class-admin.php:408
+msgid "The WordPress image module was not found."
+msgstr ""
+
+#: includes/class-admin.php:409
+msgid "the converter keeps failing"
+msgstr ""
+
+#: includes/class-admin.php:410
+msgid "unknown error"
+msgstr ""
+
+#: includes/class-admin.php:411
+msgid "The conversion took too long."
+msgstr ""
+
+#: includes/class-admin.php:412
+msgid "The converter stopped."
+msgstr ""
+
+#. translators: %d: HTTP status
+#: includes/class-admin.php:414
+msgid "Could not read the image (HTTP %d)."
+msgstr ""
+
+#. translators: %d: HTTP status
+#: includes/class-admin.php:416
+msgid "#%1$s %2$s: %3$s"
+msgstr ""
+
+#. translators: 1: attachment ID, 2: title, 3: message
+#: includes/class-admin.php:418
+msgid "the copy was not smaller"
+msgstr ""
+
+#: includes/class-admin.php:419
+msgid "animated image"
+msgstr ""
+
+#: includes/class-admin.php:420
+msgid "format not supported"
+msgstr ""
+
+#: includes/class-admin.php:421
+msgid "not enough memory"
+msgstr ""
+
+#: includes/class-admin.php:422
+msgid "conversion failed"
+msgstr ""
+
+#: includes/class-admin.php:424
+#: includes/class-admin.php:779
+msgid "Remove all WebP and AVIF copies"
+msgstr ""
+
+#: includes/class-admin.php:425
+msgid "Click again to remove all copies"
+msgstr ""
+
+#. translators: %d: number of files removed so far
+#: includes/class-admin.php:427
+msgid "Removing copies... Removed so far: %d"
+msgstr ""
+
+#. translators: %d: number of files removed so far
+#: includes/class-admin.php:429
+msgid "Done. Copies removed: %d. Your original images were not touched."
+msgstr ""
+
+#. translators: %d: number of images whose copies could not be removed
+#: includes/class-admin.php:431
+msgid "Some copies could not be removed (%d images). Check the folder permissions and try again."
+msgstr ""
+
+#. translators: %s: error message
+#: includes/class-admin.php:433
+msgid "Stopped: %s"
+msgstr ""
+
+#. translators: %s: error message
+#: includes/class-admin.php:434
+msgid "Testing..."
+msgstr ""
+
+#. translators: %s: error message
+#: includes/class-admin.php:435
+msgid "Test finished."
+msgstr ""
+
+#: includes/class-admin.php:443
+msgid "Rewrite rules: the web server sends the WebP or AVIF copy to browsers that accept it."
+msgstr ""
+
+#: includes/class-admin.php:444
+msgid "Picture tags: the page offers the WebP or AVIF copy to browsers that accept it."
+msgstr ""
+
+#: includes/class-admin.php:445
+msgid "Off: visitors get your original images."
+msgstr ""
+
+#: includes/class-admin.php:459
+#: includes/class-admin.php:698
+msgid "Settings"
+msgstr ""
+
+#: includes/class-admin.php:498
+msgid "Not a JPEG or PNG image"
+msgstr ""
+
+#: includes/class-admin.php:514
+msgid "Convert"
+msgstr ""
+
+#: includes/class-admin.php:515
+#: includes/class-admin.php:776
+msgid "Restore"
+msgstr ""
+
+#: includes/class-admin.php:536
+msgid "Yes"
+msgstr ""
+
+#: includes/class-admin.php:536
+msgid "No"
+msgstr ""
+
+#: includes/class-admin.php:561
+msgid "You are not allowed to open this page."
+msgstr ""
+
+#: includes/class-admin.php:575
+msgid "Other"
+msgstr ""
+
+#: includes/class-admin.php:586
+msgid "Settings saved."
+msgstr ""
+
+#: includes/class-admin.php:590
+msgid "JavaScript is needed for the bulk conversion on this screen."
+msgstr ""
+
+#: includes/class-admin.php:594
+msgid "Status"
+msgstr ""
+
+#: includes/class-admin.php:598
+msgid "Library"
+msgstr ""
+
+#: includes/class-admin.php:600
+msgid "JPEG and PNG images:"
+msgstr ""
+
+#: includes/class-admin.php:601
+msgid "Optimized:"
+msgstr ""
+
+#: includes/class-admin.php:602
+msgid "Space saved:"
+msgstr ""
+
+#: includes/class-admin.php:606
+msgid "Server engine"
+msgstr ""
+
+#. translators: 1: Yes or No, 2: Yes or No
+#: includes/class-admin.php:612
+msgid "WebP: %1$s. AVIF: %2$s."
+msgstr ""
+
+#. translators: %s: image library name
+#: includes/class-admin.php:618
+msgid "Image library: %s."
+msgstr ""
+
+#. translators: %s: image library name
+#: includes/class-admin.php:624
+msgid "Browser engine"
+msgstr ""
+
+#: includes/class-admin.php:625
+msgid "Checking your browser..."
+msgstr ""
+
+#: includes/class-admin.php:628
+#: includes/class-admin.php:750
+msgid "Delivery"
+msgstr ""
+
+#: includes/class-admin.php:630
+msgid "Not set up yet. It is set up when the first image has been converted."
+msgstr ""
+
+#. translators: %s: number of uploads
+#: includes/class-admin.php:641
+msgid "Uploads with a file name like photo.jpg.webp: %s. A visitor can get such a file in place of the photo it is named after. Rename or delete them in the media library."
+msgstr ""
+
+#: includes/class-admin.php:649
+msgid "Test delivery again"
+msgstr ""
+
+#: includes/class-admin.php:654
+msgid "Web server"
+msgstr ""
+
+#: includes/class-admin.php:659
+msgid "Nginx configuration"
+msgstr ""
+
+#: includes/class-admin.php:660
+msgid "Nginx does not read .htaccess. Add this to your site configuration to serve the WebP and AVIF copies:"
+msgstr ""
+
+#: includes/class-admin.php:673
+msgid "Convert your library"
+msgstr ""
+
+#: includes/class-admin.php:675
+msgid "Creates WebP and AVIF copies next to your images. Your original files are never changed or removed."
+msgstr ""
+
+#: includes/class-admin.php:682
+msgid "Bulk conversion progress"
+msgstr ""
+
+#: includes/class-admin.php:684
+msgid "Keep this tab open. Closing it stops the conversion. You can continue later."
+msgstr ""
+
+#: includes/class-admin.php:686
+msgid "Processed"
+msgstr ""
+
+#: includes/class-admin.php:688
+#: includes/class-migrate.php:634
+msgid "Errors"
+msgstr ""
+
+#: includes/class-admin.php:689
+msgid "Space saved"
+msgstr ""
+
+#: includes/class-admin.php:692
+msgid "Recent problems"
+msgstr ""
+
+#: includes/class-admin.php:707
+msgid "Formats"
+msgstr ""
+
+#: includes/class-admin.php:709
+msgid "AVIF and WebP"
+msgstr ""
+
+#: includes/class-admin.php:710
+msgid "WebP only"
+msgstr ""
+
+#: includes/class-admin.php:711
+msgid "AVIF only"
+msgstr ""
+
+#: includes/class-admin.php:714
+msgid "AVIF is smaller but slower to make. Browsers that cannot show AVIF get WebP, then your original."
+msgstr ""
+
+#: includes/class-admin.php:718
+msgid "Quality"
+msgstr ""
+
+#: includes/class-admin.php:720
+msgid "Balanced"
+msgstr ""
+
+#: includes/class-admin.php:721
+msgid "High quality"
+msgstr ""
+
+#: includes/class-admin.php:722
+msgid "Smallest files"
+msgstr ""
+
+#: includes/class-admin.php:728
+msgid "Longest side for new uploads"
+msgstr ""
+
+#: includes/class-admin.php:731
+msgid "0 keeps the WordPress default (2560 px). WordPress keeps the full-size original."
+msgstr ""
+
+#: includes/class-admin.php:735
+msgid "Metadata"
+msgstr ""
+
+#: includes/class-admin.php:735
+msgid "Remove camera data (EXIF) from the WebP and AVIF copies. The color profile stays."
+msgstr ""
+
+#: includes/class-admin.php:736
+msgid "New uploads"
+msgstr ""
+
+#: includes/class-admin.php:736
+msgid "Convert new uploads in the background."
+msgstr ""
+
+#: includes/class-admin.php:739
+msgid "Bulk engine"
+msgstr ""
+
+#: includes/class-admin.php:741
+msgid "Automatic (browser when possible)"
+msgstr ""
+
+#: includes/class-admin.php:742
+msgid "Browser"
+msgstr ""
+
+#: includes/class-admin.php:743
+msgid "Server"
+msgstr ""
+
+#: includes/class-admin.php:746
+msgid "The browser engine converts in this browser tab and needs WordPress 7.1 and HTTPS. The server engine runs while this screen is open."
+msgstr ""
+
+#: includes/class-admin.php:752
+msgid "Automatic"
+msgstr ""
+
+#: includes/class-admin.php:753
+msgid "Rewrite rules (Apache, LiteSpeed)"
+msgstr ""
+
+#: includes/class-admin.php:754
+msgid "Picture tags"
+msgstr ""
+
+#: includes/class-admin.php:755
+msgid "Off"
+msgstr ""
+
+#: includes/class-admin.php:758
+msgid "How visitors get the WebP and AVIF copies. Automatic tests rewrite rules first and falls back to picture tags."
+msgstr ""
+
+#: includes/class-admin.php:760
+msgid "Uninstall"
+msgstr ""
+
+#: includes/class-admin.php:760
+msgid "Delete all WebP and AVIF copies and the plugin data when the plugin is deleted."
+msgstr ""
+
+#: includes/class-admin.php:764
+msgid "Save settings"
+msgstr ""
+
+#: includes/class-admin.php:777
+msgid "Removes every WebP and AVIF copy this plugin made. Your original images stay exactly as they are, and your site goes back to serving them."
+msgstr ""
+
+#: includes/class-admin.php:780
+msgid "Cancel"
+msgstr ""
+
+#: includes/class-cli.php:45
+msgid "This server cannot write WebP or AVIF files. Use the browser engine in the admin screen instead."
+msgstr ""
+
+#: includes/class-cli.php:48
+msgid "This server cannot write every selected format. The others are skipped."
+msgstr ""
+
+#: includes/class-cli.php:54
+msgid "This is not a JPEG or PNG attachment."
+msgstr ""
+
+#: includes/class-cli.php:63
+msgid "Optimizing images"
+msgstr ""
+
+#: includes/class-cli.php:92
+msgid "PHP is close to its memory limit. Stopping here; run the command again to continue."
+msgstr ""
+
+#: includes/class-cli.php:116
+msgid "yes"
+msgstr ""
+
+#: includes/class-cli.php:117
+msgid "no"
+msgstr ""
+
+#. translators: 1: editor name, 2: web server
+#: includes/class-cli.php:119
+msgid "Server editor: %1$s, web server: %2$s"
+msgstr ""
+
+#. translators: 1: editor name, 2: web server
+#: includes/class-cli.php:119
+msgid "none"
+msgstr ""
+
+#. translators: 1: yes/no, 2: yes/no
+#: includes/class-cli.php:120
+msgid "Server can write WebP: %1$s, AVIF: %2$s"
+msgstr ""
+
+#. translators: 1: yes/no, 2: yes/no
+#: includes/class-cli.php:121
+msgid "Images optimized: %1$d of %2$d"
+msgstr ""
+
+#. translators: 1: optimized images, 2: all images
+#: includes/class-cli.php:122
+msgid "Files written: %1$d, saved: %2$s (%3$s%%)"
+msgstr ""
+
+#. translators: %d: number of errors
+#: includes/class-cli.php:123
+msgid "Errors: %d"
+msgstr ""
+
+#. translators: %d: number of errors
+#: includes/class-cli.php:124
+msgid "Bulk run: %1$s (%2$s engine)"
+msgstr ""
+
+#: includes/class-cli.php:153
+msgid "Give a valid attachment ID."
+msgstr ""
+
+#. translators: %d: number of files
+#: includes/class-cli.php:157
+#: includes/class-cli.php:179
+msgid "%d file removed."
+msgid_plural "%d files removed."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of files
+#: includes/class-cli.php:161
+msgid "Use --id=<id> or --all."
+msgstr ""
+
+#: includes/class-cli.php:163
+msgid "Delete every WebP and AVIF copy made by Nitida Images? Your original images stay as they are."
+msgstr ""
+
+#: includes/class-cli.php:173
+msgid "Some images could not be restored. Stopping."
+msgstr ""
+
+#. translators: 1: converted files, 2: skipped files, 3: errors
+#: includes/class-cli.php:188
+msgid "%1$d converted, %2$d skipped, %3$d errors."
+msgstr ""
+
+#: includes/class-delivery.php:302
+#: includes/class-delivery.php:316
+msgid "The Nitida Images rules could not be removed from the .htaccess files. Check the file permissions."
+msgstr ""
+
+#: includes/class-delivery.php:332
+msgid "The rules could not be removed again; please delete the Nitida Images blocks from the .htaccess files at the site root and in uploads."
+msgstr ""
+
+#: includes/class-delivery.php:782
+#: includes/class-delivery.php:912
+msgid "The .htaccess file at the site root cannot be used for the uploads folder."
+msgstr ""
+
+#: includes/class-delivery.php:793
+msgid "The uploads .htaccess file cannot be used: the path is not allowed."
+msgstr ""
+
+#: includes/class-delivery.php:800
+msgid "The uploads .htaccess file could not be read."
+msgstr ""
+
+#: includes/class-delivery.php:919
+msgid "The .htaccess file at the site root could not be read."
+msgstr ""
+
+#: includes/class-delivery.php:1026
+#: includes/class-engine-server.php:153
+#: includes/class-variants.php:305
+#: includes/class-variants.php:325
+msgid "The target path is not allowed."
+msgstr ""
+
+#: includes/class-delivery.php:1032
+#: includes/class-variants.php:312
+msgid "The file could not be written. Check the free disk space and folder permissions."
+msgstr ""
+
+#: includes/class-delivery.php:1042
+msgid "The file could not be saved. Check the folder permissions."
+msgstr ""
+
+#: includes/class-delivery.php:1060
+msgid "The uploads folder could not be found."
+msgstr ""
+
+#: includes/class-delivery.php:1063
+msgid "The uploads folder is served from another host, so it cannot be tested from here."
+msgstr ""
+
+#: includes/class-delivery.php:1068
+msgid "The test images of the plugin are missing."
+msgstr ""
+
+#. translators: %s: error message from the HTTP request.
+#: includes/class-delivery.php:1116
+msgid "The test request to the uploads folder failed: %s"
+msgstr ""
+
+#. translators: %d: HTTP status code.
+#: includes/class-delivery.php:1121
+msgid "The test image answered with HTTP %d."
+msgstr ""
+
+#. translators: 1: expected content type, 2: content type the server sent.
+#: includes/class-delivery.php:1131
+msgid "Expected %1$s from the uploads folder but the server sent %2$s. The rewrite rules do not take effect here."
+msgstr ""
+
+#: includes/class-engine-server.php:77
+msgid "Not enough PHP memory for this image size."
+msgstr ""
+
+#: includes/class-engine-server.php:118
+#: includes/class-variants.php:190
+#: includes/class-variants.php:615
+msgid "Unknown format."
+msgstr ""
+
+#: includes/class-engine-server.php:121
+msgid "The source file is missing or not allowed."
+msgstr ""
+
+#: includes/class-engine-server.php:128
+msgid "The image has too many pixels to convert safely."
+msgstr ""
+
+#: includes/class-engine-server.php:142
+msgid "CMYK JPEG files cannot be converted with GD."
+msgstr ""
+
+#: includes/class-engine-server.php:185
+msgid "The image editor did not return a file."
+msgstr ""
+
+#: includes/class-engine-server.php:193
+msgid "The image editor wrote an unexpected file."
+msgstr ""
+
+#: includes/class-engine-server.php:200
+msgid "The converted file could not be read."
+msgstr ""
+
+#: includes/class-migrate-source-converter-for-media.php:66
+#: includes/class-migrate-source-shortpixel.php:73
+msgid "pass-through delivery"
+msgstr ""
+
+#: includes/class-migrate-source-converter-for-media.php:71
+msgid "Converter for Media keeps its WebP and AVIF files in wp-content/uploads-webpc/, which repeats the folder structure (uploads-webpc/uploads/2026/05/photo.jpg.webp). Nitida Images copies each file to its own name next to the image and leaves that folder alone."
+msgstr ""
+
+#: includes/class-migrate-source-converter-for-media.php:72
+msgid "Converter for Media does not change your originals and keeps no backups."
+msgstr ""
+
+#: includes/class-migrate-source-converter-for-media.php:73
+msgid "It leaves rewrite rules marked \"Converter for Media\" in the .htaccess files of wp-content and uploads, or delivers the files through PHP."
+msgstr ""
+
+#: includes/class-migrate-source-ewww.php:80
+msgid "picture tags or JavaScript in your pages"
+msgstr ""
+
+#: includes/class-migrate-source-ewww.php:87
+msgid "EWWW Image Optimizer keeps its WebP files next to your images. With its default naming that is photo.jpg.webp, the same name Nitida Images uses, so the file is adopted as it is. With the \"replace\" naming it is photo.webp, which is copied to the Nitida Images name. EWWW makes WebP only."
+msgstr ""
+
+#: includes/class-migrate-source-ewww.php:88
+msgid "When \"Backup originals\" is set to local, EWWW keeps copies of your originals in wp-content/ewww/image-backup/. Nitida Images does not use or remove them."
+msgstr ""
+
+#: includes/class-migrate-source-ewww.php:89
+msgid "EWWW can leave rewrite rules marked EWWWIO in the .htaccess file at your site root, and it can add picture tags or JavaScript to your pages."
+msgstr ""
+
+#: includes/class-migrate-source-imagify.php:68
+#: includes/class-migrate-source-shortpixel.php:70
+msgid "picture tags in your pages"
+msgstr ""
+
+#: includes/class-migrate-source-imagify.php:73
+msgid "Imagify keeps its WebP and AVIF files next to your images with the same names Nitida Images uses (photo.jpg.webp, photo.jpg.avif), so they are adopted as they are, without copying."
+msgstr ""
+
+#: includes/class-migrate-source-imagify.php:74
+msgid "When \"Backup original images\" is on, Imagify keeps copies of your originals in wp-content/uploads/backup/. Nitida Images does not use or remove them."
+msgstr ""
+
+#: includes/class-migrate-source-imagify.php:75
+msgid "Imagify can leave rewrite rules (marked \"Imagify: rewrite rules for webp\" and \"for avif\") in the .htaccess file at your site root, or add picture tags to your pages."
+msgstr ""
+
+#: includes/class-migrate-source-shortpixel.php:80
+msgid "ShortPixel keeps its WebP and AVIF files next to your images. By default it replaces the ending (photo.webp, photo.avif), so the files are copied to the Nitida Images names. With its \"double extension\" constant it uses photo.jpg.webp, which is adopted as it is."
+msgstr ""
+
+#: includes/class-migrate-source-shortpixel.php:81
+msgid "ShortPixel keeps backups of your originals in wp-content/uploads/ShortpixelBackups/. Nitida Images does not use or remove them."
+msgstr ""
+
+#: includes/class-migrate-source-shortpixel.php:82
+msgid "ShortPixel can leave rewrite rules marked ShortPixelWebp in your .htaccess files, or deliver through picture tags."
+msgstr ""
+
+#: includes/class-migrate-source-smush.php:77
+msgid "page rewriting (Direct Conversion)"
+msgstr ""
+
+#: includes/class-migrate-source-smush.php:82
+msgid "Smush keeps its local WebP files in wp-content/smush-webp/, which repeats the folder structure of uploads (smush-webp/2026/05/photo.jpg.webp). Nitida Images copies each file to its own name next to the image and leaves the Smush folder alone. Smush makes AVIF only through its CDN."
+msgstr ""
+
+#: includes/class-migrate-source-smush.php:83
+msgid "When \"Backup original images\" is on, Smush keeps your originals next to the optimized files as photo.bak.jpg. Nitida Images does not use or remove them."
+msgstr ""
+
+#: includes/class-migrate-source-smush.php:84
+msgid "Smush can leave rewrite rules marked SMUSH-WEBP in your .htaccess file, or rewrite your pages with its Direct Conversion."
+msgstr ""
+
+#: includes/class-migrate-source-webp-express.php:77
+msgid "WebP Express keeps its WebP files either next to your images (photo.jpg.webp, or photo.webp) or in wp-content/webp-express/webp-images/, depending on its destination setting. Files at the Nitida Images name are adopted, the others are copied. WebP Express makes WebP only."
+msgstr ""
+
+#: includes/class-migrate-source-webp-express.php:78
+msgid "WebP Express does not change your originals and keeps no backups."
+msgstr ""
+
+#: includes/class-migrate-source-webp-express.php:79
+msgid "It leaves rewrite rules marked \"WebP Express\" in your .htaccess files while it is active or when it was deleted without deactivating."
+msgstr ""
+
+#. translators: 1: rule block name, 2: file path, for example "Imagify: rewrite rules for webp", "wp-content/uploads/.htaccess"
+#: includes/class-migrate-source.php:204
+msgid "rewrite rules \"%1$s\" in %2$s"
+msgstr ""
+
+#. translators: 1: plugin name, 2: what it still does, for example 'rewrite rules "EWWWIO" in .htaccess, picture tags in your pages'
+#: includes/class-migrate.php:573
+msgid "%1$s may still deliver WebP or AVIF files on your site (%2$s) next to Nitida Images. When the migration is done, switch off its delivery in %1$s. Nitida Images never changes another plugin's settings or rules."
+msgstr ""
+
+#: includes/class-migrate.php:610
+#: includes/class-migrate.php:707
+msgid "Scan for existing files"
+msgstr ""
+
+#: includes/class-migrate.php:611
+msgid "Scanning..."
+msgstr ""
+
+#. translators: 1: number of images looked at, 2: total number of images
+#: includes/class-migrate.php:613
+msgid "Scanning: %1$d of %2$d images."
+msgstr ""
+
+#. translators: 1: number of files that can be adopted, 2: number of files that can be copied
+#: includes/class-migrate.php:615
+msgid "Scan finished. Files that can be adopted: %1$d. Files that can be copied: %2$d."
+msgstr ""
+
+#. translators: 1: number of files that can be adopted, 2: number of files that can be copied
+#: includes/class-migrate.php:616
+msgid "Scan finished. No WebP or AVIF files from another plugin were found for your images."
+msgstr ""
+
+#. translators: %d: number of files that cannot be used
+#: includes/class-migrate.php:618
+msgid "Files that cannot be used (not smaller than the original): %d."
+msgstr ""
+
+#. translators: %d: number of files that cannot be used
+#: includes/class-migrate.php:619
+#: includes/class-migrate.php:708
+msgid "Start migration"
+msgstr ""
+
+#: includes/class-migrate.php:622
+#: includes/class-migrate.php:709
+msgid "Stop"
+msgstr ""
+
+#: includes/class-migrate.php:623
+msgid "Stopped. Press Continue to carry on."
+msgstr ""
+
+#. translators: 1: number of images done, 2: total number of images
+#: includes/class-migrate.php:625
+msgid "Migrating: %1$d of %2$d images."
+msgstr ""
+
+#. translators: 1: number of images done, 2: total number of images
+#: includes/class-migrate.php:627
+msgid "Finished. Adopted: %1$d. Copied: %2$d. Skipped: %3$d. Your original images and the other plugin's files were not touched."
+msgstr ""
+
+#: includes/class-migrate.php:629
+msgid "A conversion is running on your server. Waiting for it..."
+msgstr ""
+
+#: includes/class-migrate.php:630
+msgid "The uploads folder could not be found, so there is nothing to migrate."
+msgstr ""
+
+#: includes/class-migrate.php:631
+msgid "Adopted"
+msgstr ""
+
+#: includes/class-migrate.php:632
+msgid "Copied"
+msgstr ""
+
+#: includes/class-migrate.php:635
+msgid "active"
+msgstr ""
+
+#: includes/class-migrate.php:636
+msgid "installed"
+msgstr ""
+
+#: includes/class-migrate.php:637
+msgid "files or settings left behind"
+msgstr ""
+
+#. translators: 1: number of files that can be adopted, 2: number of files that can be copied
+#: includes/class-migrate.php:639
+msgid "Can be adopted: %1$d. Can be copied: %2$d."
+msgstr ""
+
+#. translators: 1: number of files that can be adopted, 2: number of files that can be copied
+#: includes/class-migrate.php:640
+msgid "Not scanned yet."
+msgstr ""
+
+#. translators: 1: folder, 2: number of files, 3: size, for example "wp-content/uploads/backup: 120 files, 40 MB"
+#: includes/class-migrate.php:642
+msgid "Backups of originals kept by this plugin in %1$s: %2$d files, %3$s. They are left alone."
+msgstr ""
+
+#. translators: 1: folder, 2: number of files, 3: size; the list was cut short
+#: includes/class-migrate.php:644
+msgid "Backups of originals kept by this plugin in %1$s: at least %2$d files, %3$s. They are left alone."
+msgstr ""
+
+#. translators: 1: folder, 2: number of files, 3: size; the list was cut short
+#: includes/class-migrate.php:645
+msgid "Where this plugin keeps things"
+msgstr ""
+
+#: includes/class-migrate.php:646
+msgid "Files at the Nitida Images names without a known plugin"
+msgstr ""
+
+#: includes/class-migrate.php:647
+msgid "Why files were skipped"
+msgstr ""
+
+#. translators: 1: attachment ID, 2: size, 3: format, 4: message
+#: includes/class-migrate.php:649
+msgid "#%1$s %2$s %3$s: %4$s"
+msgstr ""
+
+#. translators: 1: attachment ID, 2: size, 3: format, 4: message
+#: includes/class-migrate.php:651
+msgid "not smaller than the original"
+msgstr ""
+
+#: includes/class-migrate.php:652
+msgid "not a valid WebP or AVIF file"
+msgstr ""
+
+#: includes/class-migrate.php:653
+msgid "contains markup"
+msgstr ""
+
+#: includes/class-migrate.php:654
+msgid "size does not match the original"
+msgstr ""
+
+#: includes/class-migrate.php:655
+msgid "empty or too small"
+msgstr ""
+
+#: includes/class-migrate.php:656
+msgid "larger than the upload limit"
+msgstr ""
+
+#: includes/class-migrate.php:657
+msgid "outside the allowed folders"
+msgstr ""
+
+#: includes/class-migrate.php:658
+msgid "could not be read"
+msgstr ""
+
+#: includes/class-migrate.php:659
+msgid "a file of another plugin is already at the Nitida Images name"
+msgstr ""
+
+#: includes/class-migrate.php:660
+msgid "the file is gone"
+msgstr ""
+
+#: includes/class-migrate.php:661
+msgid "already known"
+msgstr ""
+
+#: includes/class-migrate.php:677
+msgid "Migrate from another image plugin"
+msgstr ""
+
+#: includes/class-migrate.php:682
+msgid "Coming from EWWW, Imagify, ShortPixel, Smush, Converter for Media or WebP Express?"
+msgstr ""
+
+#. translators: %s: plugin names, for example "Imagify, Smush"
+#: includes/class-migrate.php:701
+msgid "Found on this site: %s."
+msgstr ""
+
+#. translators: %s: plugin names, for example "Imagify, Smush"
+#: includes/class-migrate.php:705
+msgid "Keep the WebP and AVIF files these plugins already made instead of converting your images again. Files with the Nitida Images names are adopted as they are, files in other places are copied. Your original images and the other plugin's files, backups, settings and rules are never changed, moved or deleted."
+msgstr ""
+
+#: includes/class-migrate.php:711
+msgid "Migration progress"
+msgstr ""
+
+#: includes/class-queue.php:206
+msgid "PHP stopped while converting this image (memory or time limit)."
+msgstr ""
+
+#: includes/class-queue.php:473
+msgid "Unknown engine."
+msgstr ""
+
+#: includes/class-queue.php:476
+msgid "This server cannot write WebP or AVIF files. Use the browser engine instead."
+msgstr ""
+
+#. translators: 1: free disk space, 2: space needed
+#: includes/class-queue.php:490
+msgid "Not enough free disk space: %1$s free, about %2$s needed."
+msgstr ""
+
+#: includes/class-rest.php:201
+msgid "Attachment not found."
+msgstr ""
+
+#: includes/class-rest.php:245
+msgid "Unknown action."
+msgstr ""
+
+#: includes/class-rest.php:271
+msgid "The size or format is missing."
+msgstr ""
+
+#: includes/class-rest.php:284
+msgid "The request has no file."
+msgstr ""
+
+#: includes/class-rest.php:297
+#: includes/class-variants.php:196
+msgid "The file is larger than the upload limit."
+msgstr ""
+
+#: includes/class-rest.php:310
+msgid "Too many results in one request."
+msgstr ""
+
+#: includes/class-rest.php:319
+msgid "This server cannot write WebP or AVIF files."
+msgstr ""
+
+#: includes/class-rest.php:335
+msgid "A conversion is running on your server. Try again in a minute."
+msgstr ""
+
+#: includes/class-upsell.php:118
+msgid "Convert without keeping a tab open"
+msgstr ""
+
+#: includes/class-upsell.php:119
+msgid "Nitida Images Pro keeps converting in the background, and can also convert the images in your theme folder."
+msgstr ""
+
+#: includes/class-upsell.php:122
+msgid "Closing this tab stops the conversion"
+msgstr ""
+
+#: includes/class-upsell.php:123
+msgid "The server engine only works while this screen is open. Pro keeps going in the background."
+msgstr ""
+
+#: includes/class-upsell.php:126
+msgid "A store has many images"
+msgstr ""
+
+#: includes/class-upsell.php:127
+msgid "Product galleries add up quickly. Pro converts them in the background, so you do not need to keep this screen open."
+msgstr ""
+
+#: includes/class-upsell.php:130
+msgid "Your site seems to be behind Cloudflare"
+msgstr ""
+
+#: includes/class-upsell.php:131
+msgid "See how Pro works on sites that sit behind a CDN or a cache."
+msgstr ""
+
+#: includes/class-upsell.php:134
+msgid "A large library takes a while"
+msgstr ""
+
+#: includes/class-upsell.php:135
+msgid "Converting thousands of images is easier when it runs in the background. Pro does that, so you can close this tab."
+msgstr ""
+
+#: includes/class-upsell.php:138
+msgid "Running a network of sites"
+msgstr ""
+
+#: includes/class-upsell.php:139
+msgid "See what Pro offers when you manage more than one site."
+msgstr ""
+
+#: includes/class-upsell.php:142
+msgid "Images in your theme folder"
+msgstr ""
+
+#: includes/class-upsell.php:143
+msgid "We found images in your theme. They are not in the Media Library, so this free version leaves them alone. Pro can convert them too."
+msgstr ""
+
+#: includes/class-upsell.php:252
+#: includes/class-upsell.php:286
+msgid "See Pro"
+msgstr ""
+
+#: includes/class-upsell.php:253
+#: includes/class-upsell.php:287
+msgid "Dismiss"
+msgstr ""
+
+#: includes/class-upsell.php:300
+msgid "Pro"
+msgstr ""
+
+#: includes/class-variants.php:193
+msgid "The file is empty or too small."
+msgstr ""
+
+#: includes/class-variants.php:199
+#: includes/class-variants.php:212
+msgid "The file is not a valid image of this format."
+msgstr ""
+
+#: includes/class-variants.php:202
+msgid "The file contains markup and was rejected."
+msgstr ""
+
+#: includes/class-variants.php:206
+msgid "The image size could not be read."
+msgstr ""
+
+#: includes/class-variants.php:215
+msgid "The image size does not match."
+msgstr ""
+
+#: includes/class-variants.php:218
+msgid "The image size does not match the original."
+msgstr ""
+
+#: includes/class-variants.php:333
+msgid "The file could not be saved."
+msgstr ""
+
+#: includes/class-variants.php:501
+#: includes/class-variants.php:618
+msgid "This image size does not exist."
+msgstr ""

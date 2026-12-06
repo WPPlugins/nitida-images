@@ -1,0 +1,96 @@
+/* Nitida Images admin: Media > Nitida Images and the Media Library column. */
+.nt-wrap {
+	--nt-accent: var(--wp-admin-theme-color, #2271b1);
+	--nt-accent-d: var(--wp-admin-theme-color-darker-10, #135e96);
+	--nt-line: #dcdcde;
+	--nt-bg: #f6f7f7;
+	--nt-text: #1d2327;
+	--nt-muted: #50575e;
+	--nt-ok: #00a32a;
+	--nt-warn: #996800;
+	--nt-danger: #b32d2e;
+	max-width: 1000px;
+	color: var(--nt-text);
+}
+.nt-wrap *, .nt-wrap *::before, .nt-wrap *::after { box-sizing: border-box; }
+.nt-wrap [hidden] { display: none !important; }
+.nt-wrap h2 { margin: 0 0 12px; font-size: 15px; }
+.nt-wrap p { max-width: 70ch; }
+.nt-muted { color: var(--nt-muted); }
+
+.nt-card {
+	background: #fff;
+	border: 1px solid var(--nt-line);
+	border-radius: 6px;
+	padding: 16px 20px;
+	margin: 16px 0;
+}
+.nt-card > :last-child { margin-bottom: 0; }
+
+/* Status table */
+.nt-table { width: 100%; border-collapse: collapse; }
+.nt-table th, .nt-table td { padding: 8px 10px; text-align: start; vertical-align: top; border-top: 1px solid var(--nt-line); }
+.nt-table tr:first-child th, .nt-table tr:first-child td { border-top: 0; }
+.nt-table th { width: 30%; font-weight: 600; }
+.nt-pre { margin: 8px 0 0; padding: 10px; background: var(--nt-bg); border: 1px solid var(--nt-line); border-radius: 4px; overflow: auto; font-size: 12px; white-space: pre; }
+
+/* Bulk */
+.nt-actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 12px 0; }
+.nt-loading { display: flex; align-items: center; gap: 8px; margin: 8px 0; color: var(--nt-muted); }
+.nt-loading .spinner { float: none; margin: 0; visibility: visible; }
+.nt-progress { display: block; width: 100%; height: 14px; margin: 8px 0; accent-color: var(--nt-accent); }
+.nt-bulk-status { min-height: 1.5em; margin: 4px 0 12px; font-weight: 600; }
+.nt-keepopen { margin: 8px 0; padding: 8px 12px; border-inline-start: 4px solid var(--nt-warn); background: #fcf9e8; }
+.nt-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; margin: 12px 0; }
+.nt-stat { padding: 10px 12px; background: var(--nt-bg); border-radius: 6px; }
+.nt-stat dt { margin: 0; font-size: 12px; color: var(--nt-muted); }
+.nt-stat dd { margin: 2px 0 0; font-size: 18px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.nt-errors { margin: 8px 0 0; padding-inline-start: 18px; list-style: disc; color: var(--nt-danger); }
+.nt-details summary { cursor: pointer; font-weight: 600; }
+
+/* Settings form */
+.nt-form .form-table th { width: 220px; }
+.nt-form fieldset { margin: 0; }
+
+/* Restore */
+.nt-wrap .button.nt-danger { background: var(--nt-danger); border-color: var(--nt-danger); color: #fff; }
+.nt-wrap .button.nt-danger:hover { background: #8a2424; border-color: #8a2424; }
+
+/* Pro hints and notice: a description with a link, nothing more */
+.nt-hint {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 8px 16px;
+	margin: 16px 0;
+	padding: 10px 14px;
+	background: #fff;
+	border: 1px solid var(--nt-line);
+	border-inline-start: 4px solid var(--nt-accent);
+	border-radius: 4px;
+}
+.nt-hint-body { flex: 1 1 320px; }
+.nt-hint-body strong { display: block; }
+.nt-hint-actions { display: flex; gap: 8px; align-items: center; }
+.notice.nt-notice { border-inline-start-color: var(--nt-accent, #2271b1); }
+.notice.nt-notice .nt-hint-actions { margin: 0 0 .5em; }
+
+/* Media Library column */
+.column-nitida_images { width: 14em; }
+.nt-cell { line-height: 1.6; }
+.nt-badge { display: inline-block; padding: 0 8px; border-radius: 99px; background: #f0f0f1; color: #3c434a; font-size: 12px; font-weight: 600; }
+.nt-badge-done { background: #edfaef; color: #006d1f; }
+.nt-badge-partial { background: #fcf9e8; color: #6d4c00; }
+.nt-badge-error { background: #fcf0f1; color: #8a2424; }
+.nt-saved { margin-inline-start: 4px; color: var(--nt-muted, #50575e); font-variant-numeric: tabular-nums; }
+.nt-cell .nt-links { display: block; }
+.nt-cell .nt-links .button-link { margin-inline-end: 8px; }
+.nt-cell .nt-error { display: block; color: #b32d2e; font-size: 12px; }
+
+@media (max-width: 782px) {
+	.nt-form .form-table th { width: auto; }
+	.nt-table th { width: 38%; }
+}
+@media (prefers-reduced-motion: reduce) {
+	.nt-wrap * { animation: none !important; transition: none !important; }
+}
